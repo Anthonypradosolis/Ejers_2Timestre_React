@@ -1,0 +1,163 @@
+.ejercicio4 {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #ffd93d;
+  color: #2c3e50;
+  padding: 2rem;
+}
+
+.ejercicio4 header {
+  margin-bottom: 2rem;
+}
+
+.ejercicio4 nav a {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff6b6b;
+  cursor: default;
+}
+
+.ejercicio4 main {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+}
+
+.ejercicio4 form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ejercicio4 label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.ejercicio4 input,
+.ejercicio4 select {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  transition: border-color 0.3s;
+}
+
+.ejercicio4 input:focus,
+.ejercicio4 select:focus {
+  outline: none;
+  border-color: #ff6b6b;
+}
+
+.ejercicio4 input.error-input {
+  border-color: #ff4444;
+}
+
+.error {
+  color: #ff4444;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.ejercicio4 fieldset {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.ejercicio4 legend {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  padding: 0 0.5rem;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checkbox-group label {
+  font-size: 1rem;
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.ejercicio4 input[type="checkbox"] {
+  width: auto;
+  cursor: pointer;
+  margin: 0;
+}
+
+.botones-container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ejercicio4 button {
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  flex: 1;
+  min-width: 200px;
+}
+
+.ejercicio4 button[type="submit"] {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.ejercicio4 button[type="button"] {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.ejercicio4 button:hover {
+  opacity: 0.85;
+}
+
+.mensaje-exito {
+  background-color: #4caf50;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,36 @@
+/* Variables de tema claro */
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #333;
+  --primary-color: #4CAF50;
+  --button-bg: #4CAF50;
+  --button-hover: #45a049;
+  --nav-bg: #ffffff;
+  --card-bg: #ffffff;
+  --border-color: #e0e0e0;
+  --hover-bg: rgba(76, 175, 80, 0.1);
+}
+
+/* Variables de tema oscuro */
+:root[theme="dark"] {
+  --bg-color: #1a1a1a;
+  --text-color: #f0f0f0;
+  --primary-color: #2196F3;
+  --button-bg: #2196F3;
+  --button-hover: #0b7dda;
+  --nav-bg: #2d2d2d;
+  --card-bg: #2d2d2d;
+  --border-color: #404040;
+  --hover-bg: rgba(33, 150, 243, 0.1);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilos globales de la aplicación */
+#root {
+  min-height: 100vh;
+}

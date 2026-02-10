@@ -1,0 +1,41 @@
+.ejercicio3 {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  background: #ffd93d;
+  color: #2c3e50;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.ejercicio3 .logo {
+  max-width: 200px;
+  height: auto;
+}
+
+#cuenta-atras {
+  text-align: center;
+}
+
+#cuenta-atras h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #2c3e50;
+}
+
+#tiempo-restante {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  color: #ff6b6b;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#tiempo-restante span {
+  display: inline-block;
+  min-width: 2.5ch;
+  text-align: center;
+}

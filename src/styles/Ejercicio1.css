@@ -1,0 +1,102 @@
+.ejercicio1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  min-height: 80vh;
+}
+
+.ejercicio1 .logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.ejercicio1 h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.tareas-container {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hacer-colada,
+.cuidar-hermana,
+.pasear-perro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tareas-container img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: filter 0.5s ease;
+}
+
+/* Filtro blanco y negro */
+.blanco-negro {
+  filter: grayscale(100%);
+}
+
+/* Imagen a color */
+.color {
+  filter: grayscale(0%);
+}
+
+.botones-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.boton-tareas,
+.boton-tema {
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--button-bg);
+  color: white;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.boton-tareas:hover:not(:disabled),
+.boton-tema:hover {
+  background-color: var(--button-hover);
+  transform: translateY(-2px);
+}
+
+.boton-tareas:active:not(:disabled),
+.boton-tema:active {
+  transform: translateY(0);
+}
+
+.boton-tareas:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .tareas-container {
+    gap: 20px;
+  }
+  
+  .tareas-container img {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .ejercicio1 .logo {
+    width: 120px;
+  }
+}
