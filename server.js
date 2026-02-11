@@ -13,8 +13,8 @@ const registros = [];
 // Lista pública de girasoles
 const girasoles = [
   { nombre: "Boochan", img: "/webp/boo.webp" },
-  { nombre: "Masao", img: "/webp/kaza.webp" },
-  { nombre: "Kazama", img: "/webp/masao.webp" },
+  { nombre: "Masao", img: "/webp/masao.webp" },
+  { nombre: "Kazama", img: "/webp/kaza.webp" },
   { nombre: "Nene", img: "/webp/nene.webp" },
   { nombre: "Shinchan", img: "/webp/shin.webp" },
 ];
